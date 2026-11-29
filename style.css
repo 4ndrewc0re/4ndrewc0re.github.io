@@ -1,5 +1,16 @@
 body, html {
-background: url(background.jpg);
+  height: 100%;
+}
+
+.bg {
+  /* The image used */
+  background-image: url("background.jpg");
+
+  /* Full height */
+  height: 100%;
+
+  /* Center and scale the image nicely */
+  background-position: center;
   background-repeat: no-repeat;
-  background-size: auto;
+  background-size: cover;
 }
